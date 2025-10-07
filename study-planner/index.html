@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📚 Study Planner</h1>
+
+    <div class="task-input">
+      <input type="text" id="title" placeholder="Enter Task Title" />
+      <input type="datetime-local" id="dueDate" />
+      <select id="priority">
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+      <button id="addTaskBtn">Add Task</button>
+    </div>
+
+    <div class="filters">
+      <button id="showAll">All</button>
+      <button id="showCompleted">Completed</button>
+      <button id="showPending">Pending</button>
+      <span id="taskCount"></span>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
